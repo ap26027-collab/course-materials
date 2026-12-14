@@ -61,7 +61,7 @@ Pull request → review από το άλλο μέλος → merge → όλοι *
        assert loans_of([], "maria") == []
    ```
 4. `python -m pytest -v` → τα tests σας **αποτυγχάνουν**. Αυτό περιμένουμε: η συνάρτηση δεν έχει γραφτεί ακόμα.
-5. **Commit μόνο των tests** (π.χ. `Add tests for loans_of`). Αυτό το commit πρέπει να είναι **πριν** από τον κώδικα· φαίνεται στην καρτέλα **Commits** του pull request και βαθμολογείται.
+5. **Commit 1 = το αρχείο με τον σκελετό (`...`) και τα tests μαζί** (π.χ. `Add tests for loans_of`) → **Publish Branch** (push). **Δεν χρειάζεται pull request σε αυτό το βήμα**: το pull request ανοίγει στο βήμα 8, αφού γράψετε τον κώδικα. Αυτό το commit πρέπει να είναι **πριν** από τον κώδικα· φαίνεται στην καρτέλα **Commits** του pull request και βαθμολογείται.
 
 ## Βήμα 3 · Ο κώδικας: από εσάς
 
@@ -70,7 +70,7 @@ Pull request → review από το άλλο μέλος → merge → όλοι *
    - **Ομαδοποίηση:** `totals = {}` → `for r in records:` → `totals[key] = totals.get(key, 0) + ποσό` → `return totals`
    - **Μία τιμή:** μια μεταβλητή πριν το loop, ενημέρωση μέσα, `return` **μετά** το loop (όχι μέσα του).
 7. `python -m pytest -v` μέχρι να γίνουν όλα πράσινα. Κολλήσατε; Διαβάστε το μήνυμα λάθους από κάτω προς τα πάνω: η τελευταία γραμμή λέει τι πήγε στραβά, και λίγο πιο πάνω φαίνεται σε ποια γραμμή.
-8. Commit (π.χ. `Implement loans_of`) → **Publish Branch** → **pull request**. Συμπληρώστε **όλη** την περιγραφή:
+8. **Commit 2 = ο κώδικας** (ξεχωριστό commit, π.χ. `Implement loans_of`) → **Sync Changes** (push) → **pull request**. Συμπληρώστε **όλη** την περιγραφή:
    - *What does this change do?* Adds `loans_of(loans, member)` in `app/filters.py`.
    - *How did you check it works?* `python -m pytest -v` → 4 passed. Tests: a member with two loans, a member with none, an empty list.
    - Την ενότητα *AI log* του προτύπου αφήστε την κενή αυτή την εβδομάδα.
@@ -81,7 +81,7 @@ Pull request → review από το άλλο μέλος → merge → όλοι *
 - **(α)** την τελευταία γραμμή του pytest, π.χ. `7 passed`, και
 - **(β)** ένα συγκεκριμένο σημείο: μια ερώτηση για μια γραμμή («τι γίνεται αν το `member` δεν υπάρχει;») ή ένα test που λείπει.
 
-Ένα σκέτο «LGTM» δεν μετράει ως review. Μετά **Approve** και **merge**.
+Ένα σκέτο «LGTM» δεν μετράει ως review. Μετά **Approve** και merge με **Create a merge commit**, **όχι** «Squash and merge»: το squash ενώνει τα commits σε ένα και χάνεται η σειρά tests → κώδικας.
 
 ## Παραδοτέο, Τετάρτη 16/12, 23:59
 
