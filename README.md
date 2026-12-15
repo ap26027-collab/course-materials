@@ -22,7 +22,7 @@ You get the two repositories as e-mail invitations from GitHub. Accept them with
 - **Worked lab solutions, with explanations** (in Greek): [week 1](week01/week1_lab_solutions.ipynb) · [week 2](week02/week2_lab_solutions.ipynb). Try the lab on your own first, then compare.
 - **Week 3 homework (due Wed 16 Dec, 23:59):** [individual exercises](week03/EXERCISES.md) · [team task](week03/TEAM_TASK.md) (in Greek).
 - **Week 4 homework (due Mon 21 Dec, 23:59):** [individual exercises](week04/EXERCISES.md) · [team task](week04/TEAM_TASK.md) (in Greek).
-- Week 1 exercises: pushes made by the end of Tuesday 1 December count, with no penalty.
+- ~~Week 1 exercises: pushes made by the end of Tuesday 1 December count, with no penalty.~~
 
 ## Getting a lab notebook
 
@@ -37,9 +37,9 @@ git clone https://github.com/hua-intro-python-2026/course-materials.git
 
 | Week | Date | Topic |
 |---|---|---|
-| 1 | 24 Nov | Thinking in code; working in teams with Git and GitHub |
-| 2 | 1 Dec | Decisions, loops and functions |
-| 3 | 8 Dec | Lists, dictionaries, sets, tuples |
+| ~~1~~ | ~~24 Nov~~ | ~~Thinking in code; working in teams with Git and GitHub~~ ✓ |
+| ~~2~~ | ~~1 Dec~~ | ~~Decisions, loops and functions~~ ✓ |
+| ~~3~~ | ~~8 Dec~~ | ~~Lists, dictionaries, sets, tuples~~ ✓ |
 | 4 | 15 Dec | Exceptions, files, modules |
 | 5 | 22 Dec | Classes |
 | 6 | 12 Jan | pandas and plotting |
@@ -47,13 +47,15 @@ git clone https://github.com/hua-intro-python-2026/course-materials.git
 
 ## Weekly exercises
 
-Due **Monday 23:59** (Athens time): 30 Nov · 7 Dec · **Wed 16 Dec** · 21 Dec · 11 Jan · 18 Jan.
+Due **Monday 23:59** (Athens time): ~~30 Nov~~ · ~~7 Dec~~ · **Wed 16 Dec** · 21 Dec · 11 Jan · 18 Jan.
 Your last push before the deadline is graded. Run `pytest` before you push.
 
 ## Using AI
 
-- Weeks 1–2: no AI.
-- Week 3: AI may explain (an error, a line, a concept), not write code.
-- Week 4: AI may write code only in lab Part B (the notebook), against tests you wrote first. Everywhere else it may explain, not write. Every pull request logs how you used AI.
+- ~~Weeks 1–2: no AI.~~
+- Week 3 (homework due Wed 16 Dec): AI may explain (an error, a line, a concept), not write code.
+- Week 4: AI may write code only in lab Part B (the notebook), against tests you wrote first. Everywhere else, including the team repository, it may explain, not write.
 - Week 5 on: AI may write team code, only against tests you wrote and committed first.
-- Exercises: AI may explain, not write.
+- Exercises (all weeks): AI may explain, not write.
+- From week 3, every pull request includes the AI log (or *No AI used*).
+- Always: if you cannot explain a line you committed, it is not yours yet. In the lab and in the final oral you may be asked to explain or change your own code.
